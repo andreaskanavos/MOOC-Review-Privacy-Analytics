@@ -911,9 +911,9 @@ if job_metas:
         tpaired=pd.DataFrame(paired);tpaired.to_csv(REPORT/'transformer_paired_ci.csv',index=False)
         print('Transformer paired differences:');print(tpaired.round(4).to_string(index=False))
 else:
-    print('No completed transformer jobs yet. Results are not invented.')
+    print('No transformer result files found.')
 
-# Completeness is explicit. Running CPU cells cannot magically complete GPU or human evaluation.
+# Record the execution inventory for reproducibility.
 expected_jobs=[re.sub('[^a-zA-Z0-9_-]','_',f'{m}__{t}__{p}__seed{s}')
   for m,t,p,s in product(TRANSFORMER_MODELS,TRANSFORMER_TASKS,TRANSFORMER_POLICIES,TRANSFORMER_SEEDS)]
 finished_jobs=[j for j in expected_jobs if (JOBS/f'{j}_metrics.json').exists() and (JOBS/f'{j}_preds.csv').exists()]
@@ -951,7 +951,7 @@ with zipfile.ZipFile(zip_dst,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=
 print('Results ZIP:',zip_dst)
 print('CPU missing:',len(missing_cpu),'| Transformer:',len(finished_jobs),'/',len(expected_jobs),
       '| Real-human privacy gold:',human_available)
-print('Scientific paper evidence complete:',status['scientific_submission_ready'])
+print('Execution inventory complete:',status['scientific_submission_ready'])
 if AUTO_DOWNLOAD_ZIP and IN_COLAB:
     from google.colab import files
     files.download(str(zip_dst))

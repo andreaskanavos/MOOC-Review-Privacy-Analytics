@@ -22,10 +22,10 @@ This repository provides the experimental source code and supporting reproducibi
 
 | Notebook | Description |
 | --- | --- |
-| `00_Original_Experiments.ipynb` | Text preprocessing, de-identification policies, classical and transformer-based rating prediction, sentiment analysis, robustness, and privacy evaluation. |
-| `01_Revision_Transformers_GPU.ipynb` | Comparative transformer-based rating prediction using DistilBERT and RoBERTa across text de-identification policies and training configurations. |
-| `02_Revision_CPU_Diagnostics.ipynb` | Sentiment stability, entity-level masking analysis, classification baselines, statistical comparisons, and metadata linkability. |
-| `03_Revision_Synthetic_Privacy.ipynb` | Sensitive-information detection under standard and challenging synthetic conditions, including span-boundary and token-level evaluation. |
+| `00_Experiment_Pipeline.ipynb` | Text preprocessing, de-identification policies, classical and transformer-based rating prediction, sentiment analysis, robustness, and privacy evaluation. |
+| `01_Transformer_Classification.ipynb` | Comparative transformer-based rating prediction using DistilBERT and RoBERTa across text de-identification policies and training configurations. |
+| `02_Statistical_and_Metadata_Analysis.ipynb` | Sentiment stability, entity-level masking analysis, classification baselines, statistical comparisons, and metadata linkability. |
+| `03_Synthetic_Privacy_Evaluation.ipynb` | Sensitive-information detection under standard and challenging synthetic conditions, including span-boundary and token-level evaluation. |
 
 ## Data and Reproducibility
 
@@ -35,4 +35,4 @@ Individual review records, reviewer identifiers, private annotations, and review
 
 ## Citation
 
-Chrysanthi Vasileiou and Andreas Kanavos. *Beyond Text Masking in Privacy-Preserving MOOC Review Analytics*. Manuscript under revision for **Future Internet**.
+Chrysanthi Vasileiou and Andreas Kanavos. *Beyond Text Masking in Privacy-Preserving MOOC Review Analytics*. **Future Internet**, Special Issue: *AI and Machine Learning in Intelligent Systems*.
