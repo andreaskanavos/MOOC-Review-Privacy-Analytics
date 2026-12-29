@@ -10,10 +10,10 @@ Download the original Coursera dataset archive (`Coursera_courses.zip`) from its
 
 | Notebook | Runtime | Purpose |
 | --- | --- | --- |
-| [00 Original experiments](https://colab.research.google.com/github/andreaskanavos/MOOC-Review-Privacy-Analytics/blob/main/notebooks/00_Original_Experiments.ipynb) | GPU | Archived original experiment pipeline; not needed to repeat the manuscript results. |
-| [01 Revision transformers](https://colab.research.google.com/github/andreaskanavos/MOOC-Review-Privacy-Analytics/blob/main/notebooks/01_Revision_Transformers_GPU.ipynb) | GPU | 24 missing jobs: 2 architectures × 2 tasks × Basic NER/Regex × 3 seeds. If masking counts drift, select all_policies (48 jobs); larger_training runs 12 additional RoBERTa jobs with 22,680 training reviews. |
-| [02 Revision CPU diagnostics](https://colab.research.google.com/github/andreaskanavos/MOOC-Review-Privacy-Analytics/blob/main/notebooks/02_Revision_CPU_Diagnostics.ipynb) | CPU | Full-test TextBlob, entity types, reviewer-string overlap, majority baselines, equivalence-class sizes and classical paired course-cluster inference (requires original results ZIP for inference). |
-| [03 Revision synthetic privacy](https://colab.research.google.com/github/andreaskanavos/MOOC-Review-Privacy-Analytics/blob/main/notebooks/03_Revision_Synthetic_Privacy.ipynb) | CPU | Original and harder synthetic cases, containment/exact-boundary/token-overlap metrics. No real review data required. |
+| `00_Original_Experiments.ipynb` | GPU | Archived original experiment pipeline; not needed to repeat the manuscript results. |
+| `01_Revision_Transformers_GPU.ipynb` | GPU | 24 missing jobs: 2 architectures × 2 tasks × Basic NER/Regex × 3 seeds. If masking counts drift, select all_policies (48 jobs); larger_training runs 12 additional RoBERTa jobs with 22,680 training reviews. |
+| `02_Revision_CPU_Diagnostics.ipynb` | CPU | Full-test TextBlob, entity types, reviewer-string overlap, majority baselines, equivalence-class sizes and classical paired course-cluster inference (requires original results ZIP for inference). |
+| `03_Revision_Synthetic_Privacy.ipynb` | CPU | Original and harder synthetic cases, containment/exact-boundary/token-overlap metrics. No real review data required. |
 
 The default GPU experiment is resumable at completed-job granularity via Drive; rerun the notebook after a runtime disconnect. It compares test cohort hashes and masking counts with archived runs; matching counts alone do not prove identical individual spans. Original and revision environments are recorded separately. New Colab notebooks have been syntax checked; GPU training and Colab dependency installation still require execution.
 
