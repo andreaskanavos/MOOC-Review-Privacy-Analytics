@@ -2,6 +2,9 @@
 
 Chrysanthi Vasileiou and Andreas Kanavos — Department of Informatics, Ionian University, Greece.
 
+**Journal:** [Future Internet](https://www.mdpi.com/journal/futureinternet) (MDPI)  
+**Special Issue:** [AI and Machine Learning in Intelligent Systems](https://www.mdpi.com/journal/futureinternet/special_issues/S7UZ558I10)
+
 Reproducibility material for the study of de-identification and predictive utility on Coursera review text. The original experiment code and revision notebooks are separated deliberately. Revision notebooks have not yet produced new empirical results.
 
 ## Run in Google Colab
