@@ -7,3 +7,9 @@ __pycache__/
 *predictions.csv
 *.pt
 *.safetensors
+
+# Local research data, caches and generated outputs
+data/
+analysis_outputs/
+MOOC_Transformer_Results/
+*.pkl
