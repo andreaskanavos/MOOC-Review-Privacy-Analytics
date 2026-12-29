@@ -14,18 +14,20 @@ This repository provides the experimental source code and supporting reproducibi
 
 | Directory | Description |
 | --- | --- |
-| `notebooks/` | Experimental pipelines and evaluation workflows |
-| `src/` | Python implementations and supplementary analytical procedures |
+| `code/` | Experimental notebooks and Python implementations |
 | `benchmarks/` | Constructed synthetic benchmark for sensitive-information detection |
 
 ## Experimental Workflows
 
-| Notebook | Description |
+| File | Description |
 | --- | --- |
 | `00_Experiment_Pipeline.ipynb` | Text preprocessing, de-identification policies, classical and transformer-based rating prediction, sentiment analysis, robustness, and privacy evaluation. |
 | `01_Transformer_Classification.ipynb` | Comparative transformer-based rating prediction using DistilBERT and RoBERTa across text de-identification policies and training configurations. |
 | `02_Statistical_and_Metadata_Analysis.ipynb` | Sentiment stability, entity-level masking analysis, classification baselines, statistical comparisons, and metadata linkability. |
 | `03_Synthetic_Privacy_Evaluation.ipynb` | Sensitive-information detection under standard and challenging synthetic conditions, including span-boundary and token-level evaluation. |
+| `metadata_risk.py` | Metadata uniqueness and linkability analysis. |
+| `training_distribution_analysis.py` | Matched-size class-aware and natural-prevalence training comparisons. |
+| `annotation_sampling.py` | Sampling procedures for independent sensitive-information annotation. |
 
 ## Data and Reproducibility
 
@@ -35,4 +37,4 @@ Individual review records, reviewer identifiers, private annotations, and review
 
 ## Citation
 
-Chrysanthi Vasileiou and Andreas Kanavos. *Beyond Text Masking in Privacy-Preserving MOOC Review Analytics*. **Future Internet**, Special Issue: *AI and Machine Learning in Intelligent Systems*.
+Chrysanthi Vasileiou and Andreas Kanavos. *Beyond Text Masking in Privacy-Preserving MOOC Review Analytics*. Research manuscript.
