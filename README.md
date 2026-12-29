@@ -1,33 +1,38 @@
 # Beyond Text Masking in Privacy-Preserving MOOC Review Analytics
 
-Chrysanthi Vasileiou and Andreas Kanavos — Department of Informatics, Ionian University, Greece.
+Chrysanthi Vasileiou and Andreas Kanavos  
+Department of Informatics, Ionian University, Corfu, Greece
 
 **Journal:** [Future Internet](https://www.mdpi.com/journal/futureinternet) (MDPI)  
 **Special Issue:** [AI and Machine Learning in Intelligent Systems](https://www.mdpi.com/journal/futureinternet/special_issues/S7UZ558I10)
 
-Reproducibility material for the study of de-identification and predictive utility on Coursera review text. The original experiment code and revision notebooks are separated deliberately. Revision notebooks have not yet produced new empirical results.
+## Overview
 
-## Run in Google Colab
+This repository provides the experimental source code and supporting reproducibility materials for the investigation of text de-identification in MOOC review analytics. The experimental framework examines the effects of regular-expression masking and named entity recognition on predictive utility, sentiment stability, robustness, and residual privacy risks using Coursera reviews.
 
-Download the original Coursera dataset archive (`Coursera_courses.zip`) from its public source and place it in the root of your Google Drive (MyDrive). The revision notebooks check its SHA-256 and reproduce the original deterministic split. Do not upload review data or result archives to this repository.
+## Repository Structure
 
-| Notebook | Runtime | Purpose |
-| --- | --- | --- |
-| `00_Original_Experiments.ipynb` | GPU | Archived original experiment pipeline; not needed to repeat the manuscript results. |
-| `01_Revision_Transformers_GPU.ipynb` | GPU | 24 missing jobs: 2 architectures × 2 tasks × Basic NER/Regex × 3 seeds. If masking counts drift, select all_policies (48 jobs); larger_training runs 12 additional RoBERTa jobs with 22,680 training reviews. |
-| `02_Revision_CPU_Diagnostics.ipynb` | CPU | Full-test TextBlob, entity types, reviewer-string overlap, majority baselines, equivalence-class sizes and classical paired course-cluster inference (requires original results ZIP for inference). |
-| `03_Revision_Synthetic_Privacy.ipynb` | CPU | Original and harder synthetic cases, containment/exact-boundary/token-overlap metrics. No real review data required. |
+| Directory | Description |
+| --- | --- |
+| `notebooks/` | Experimental pipelines and evaluation workflows |
+| `src/` | Python implementations and supplementary analytical procedures |
+| `benchmarks/` | Constructed synthetic benchmark for sensitive-information detection |
 
-The default GPU experiment is resumable at completed-job granularity via Drive; rerun the notebook after a runtime disconnect. It compares test cohort hashes and masking counts with archived runs; matching counts alone do not prove identical individual spans. Original and revision environments are recorded separately. New Colab notebooks have been syntax checked; GPU training and Colab dependency installation still require execution.
+## Experimental Workflows
 
-## Repository structure
+| Notebook | Description |
+| --- | --- |
+| `00_Original_Experiments.ipynb` | Text preprocessing, de-identification policies, classical and transformer-based rating prediction, sentiment analysis, robustness, and privacy evaluation. |
+| `01_Revision_Transformers_GPU.ipynb` | Comparative transformer-based rating prediction using DistilBERT and RoBERTa across text de-identification policies and training configurations. |
+| `02_Revision_CPU_Diagnostics.ipynb` | Sentiment stability, entity-level masking analysis, classification baselines, statistical comparisons, and metadata linkability. |
+| `03_Revision_Synthetic_Privacy.ipynb` | Sensitive-information detection under standard and challenging synthetic conditions, including span-boundary and token-level evaluation. |
 
-- `notebooks/`: executable Colab workflows.
-- `src/`: original Python code and independent follow-up methods (some scripts require local path configuration).
-- `benchmarks/`: constructed synthetic benchmark only; generated from templates, no real review data.
+## Data and Reproducibility
 
-The code reconstructs split membership locally from the dataset rather than exposing review identifiers. The source archive checksum is checked by the revision notebooks. Private review text, reviewer identifiers, annotation packets, model predictions linked to individual records and original result archives are excluded. Aggregate results are not part of this initial code release. The synthetic benchmark is not an estimate of real-world PII detection performance. Independent annotations and external benchmark evaluation are separate pending revision work.
+The experimental workflows use the publicly available Coursera dataset. The notebooks define the preprocessing procedures, deterministic data partitions, random seeds, model configurations, and evaluation metrics. The constructed synthetic benchmark is included in the repository.
+
+Individual review records, reviewer identifiers, private annotations, and review-level model predictions are excluded to protect personal information.
 
 ## Citation
 
-Chrysanthi Vasileiou and Andreas Kanavos. *Beyond Text Masking in Privacy-Preserving MOOC Review Analytics*. Manuscript under revision.
+Chrysanthi Vasileiou and Andreas Kanavos. *Beyond Text Masking in Privacy-Preserving MOOC Review Analytics*. Manuscript under revision for **Future Internet**.
