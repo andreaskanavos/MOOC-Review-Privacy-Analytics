@@ -38,7 +38,7 @@ The experimental workflows use [Course Reviews on Coursera](https://www.kaggle.c
 
 ### Execution
 
-1. Run `code/00_Experiment_Pipeline.ipynb` using the Coursera source data to reproduce the original experimental archive.
+1. Run `code/00_Experiment_Pipeline.ipynb` with `Coursera_courses.zip` in the local `data/` directory to reproduce the original experimental archive. Set `MOOC_DATA_DIR` and `MOOC_OUTPUT_DIR` to use alternative locations.
 2. Run `code/01_Transformer_Classification.ipynb` in a GPU-enabled Jupyter environment with the extracted Coursera dataset. Set `MOOC_DATA_DIR` and `MOOC_OUTPUT_DIR` to configure the input and output directories. The notebook supports resuming completed configurations and evaluates all four policies by default.
 3. Run `code/02_Statistical_and_Metadata_Analysis.ipynb` from the repository root with the original `Coursera_courses.zip` and `chrysa_journal_results_v2.zip` in a local `data/` directory. The environment variables `MOOC_DATA_DIR` and `MOOC_OUTPUT_DIR` allow alternative input and output locations.
 4. Run `code/03_Synthetic_Privacy_Evaluation.ipynb` and `code/04_External_Privacy_Evaluation.ipynb` for the synthetic and external privacy evaluations.
