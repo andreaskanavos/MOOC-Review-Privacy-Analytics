@@ -14,8 +14,8 @@ This repository provides the experimental source code and supporting reproducibi
 
 | Directory | Description |
 | --- | --- |
-| `code/` | Experimental notebooks and Python implementations |
 | `benchmarks/` | Constructed standard and challenging synthetic benchmarks for sensitive-information detection |
+| `code/` | Experimental notebooks and Python implementations |
 | `results/` | Aggregate predictive-utility and privacy-evaluation results, with experimental provenance |
 
 ## Experimental Workflows
