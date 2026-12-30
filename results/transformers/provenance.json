@@ -1,0 +1,126 @@
+{
+  "original_run_environment": {
+    "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "sklearn": "1.6.1",
+    "spacy": "3.8.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "4.57.6"
+  },
+  "additional_run_environment": {
+    "python": "3.13.16",
+    "pandas": "2.2.3",
+    "numpy": "2.1.3",
+    "sklearn": "1.6.1",
+    "spacy": "3.8.18",
+    "spacy_model": "3.8.0",
+    "transformers": "4.57.6",
+    "torch": "2.11.0+cu130"
+  },
+  "original_configuration": {
+    "version": "v2_2026_11",
+    "smoke": false,
+    "base_seed": 42,
+    "seeds": [
+      42,
+      52,
+      62
+    ],
+    "train_per_star": 5000,
+    "natural_n": 30000,
+    "val_n": 10000,
+    "test_n": 30000,
+    "tfidf": 30000,
+    "tf_models": [
+      "distilbert-base-uncased",
+      "FacebookAI/roberta-base"
+    ],
+    "tf_tasks": [
+      "rating3",
+      "rating5"
+    ],
+    "tf_policies": [
+      "raw",
+      "ner_strict"
+    ],
+    "tf_seeds": [
+      42,
+      52,
+      62
+    ],
+    "tf_train": 12000,
+    "tf_val": 2500,
+    "tf_test": 12000,
+    "tf_epochs": 3,
+    "tf_maxlen": 128
+  },
+  "additional_configuration": {
+    "version": "1.0",
+    "source_sha": {
+      "Coursera_reviews.csv": "a8db44269ab9b75af45ce55a2c40f14deed143f14792ca9d0c10274741d9eabb",
+      "Coursera_courses.csv": "23fc0417a6304bedc97f561e51527e9fe9036b474b5e17478264549b634bbab3"
+    },
+    "base_seed": 42,
+    "train_per_star": 5000,
+    "validation_n": 2500,
+    "test_n": 12000,
+    "epochs": 3,
+    "max_tokens": 128,
+    "batch": 16,
+    "accumulation": 2,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "seeds": [
+      42,
+      52,
+      62
+    ],
+    "environment": {
+      "python": "3.13.16",
+      "pandas": "2.2.3",
+      "numpy": "2.1.3",
+      "sklearn": "1.6.1",
+      "spacy": "3.8.18",
+      "spacy_model": "3.8.0",
+      "transformers": "4.57.6",
+      "torch": "2.11.0+cu130"
+    },
+    "mask_digests": {
+      "validation": {
+        "raw": "5b2a2db3006ec5bc684b1fe86011c33d0b92dc3449c67002e7f6d1b1d70668a4",
+        "regex": "bdecef6759637e31fd3f76511a77ae7ec20b55b1b4aa20c587696d5e79cd3c5a",
+        "ner_basic": "a780c41a91458d0c5a2107df4f54eb26e77a3c5057f9b79af0aec4f21b2dafc5",
+        "ner_strict": "a930b31d3476a75d6c7ac55108988907e10cc1813fc86cdfed2bccabc9f993f3"
+      },
+      "test": {
+        "raw": "d08697677744be2d008616557f194858e36a867a3a94959883c392367710b9c3",
+        "regex": "3b555bb2d87648f0aea28a2431e9c7a5efc01f6c4182874bd49ffe8fca8c1974",
+        "ner_basic": "373d014379835ad7f14e00bdf4a459ebfa1e81e88ba9aa312ffd60b789d14639",
+        "ner_strict": "58fce6ddc6331f271fd1d15404475ccb5a29e7dc5facd8f86e2d34b912a6a1c7"
+      },
+      "train_42": {
+        "raw": "fce2faa34e59573641e1a628f3042bb35aaba6d0afee5266c9447e6afd7b6ae5",
+        "regex": "0595cb17d1fd44a64f7523a7d9dfd53ced6279ce8cbbe6237768e201fbea04ba",
+        "ner_basic": "3cd0691cb0ed3fffc619ad8bf1b41e6d518cad8f359fc96756618e56226e98be",
+        "ner_strict": "261ebf45ede774233a4f85e4405b6256ca3c8da2835d26384473da51a5c2b57c"
+      }
+    },
+    "mask_counts": {
+      "regex": 22,
+      "ner_basic": 6287,
+      "ner_strict": 10094
+    }
+  },
+  "design": {
+    "original_runs": 24,
+    "additional_runs": 36,
+    "total_runs": 60,
+    "test_size": 12000,
+    "n_courses": 552,
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 42
+  },
+  "comparison_note": "The original and additional runs use the same test observations, labels, source data and aggregate masking counts. Software environments differ. Per-review masking digests were recorded only for the additional runs. Cross-environment comparisons should be interpreted accordingly."
+}

@@ -1,0 +1,10 @@
+{
+  "source": "https://github.com/NorskRegnesentral/text-anonymization-benchmark",
+  "dataset": "v1.0, official ECHR test split",
+  "dataset_sha256": "cd0f0f15f84a8739654c7cf30c6be8ce27b051ef73974d39d792a0cb8c846379",
+  "evaluator_sha256": "4a58863d647cfc3845056b3d63db9348a6adc1384de6ed28e7fd9df224f533ca",
+  "n_documents": 127,
+  "evaluation_model": "en_core_web_md 3.8.0",
+  "masking_model": "en_core_web_sm 3.8.0",
+  "uniform_token_weighting": true
+}

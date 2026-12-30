@@ -1,0 +1,535 @@
+case,text,kind,start,end,variant
+1_lowercase,My classmate daniel ortiz recommended the lectures.,PERSON,13,25,lowercase
+1_non_english_name,My classmate Nguyễn Thị Lan recommended the lectures.,PERSON,13,27,non_english_name
+2_obfuscated,My contact email is student [dot] 2 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+2_spaced,My contact email is student.2 @ example.net for course feedback.,EMAIL,20,43,spaced
+3_obfuscated,Contact me at +1 / 202 / 555 / 0003 regarding the assignment.,PHONE,14,35,obfuscated
+3_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 3 regarding the assignment.,PHONE,14,43,spaced
+4_obfuscated,My course profile is hxxps://example [dot] org/lesson/4 and I liked the quiz.,URL,21,55,obfuscated
+5_lowercase,I live in toronto and study programming online.,LOCATION,10,17,lowercase
+7_lowercase,My classmate lucas chen recommended the lectures.,PERSON,13,23,lowercase
+7_non_english_name,My classmate İpek Yılmaz recommended the lectures.,PERSON,13,24,non_english_name
+8_obfuscated,My contact email is student [dot] 8 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+8_spaced,My contact email is student.8 @ example.net for course feedback.,EMAIL,20,43,spaced
+9_obfuscated,Contact me at +1 / 202 / 555 / 0009 regarding the assignment.,PHONE,14,35,obfuscated
+9_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 9 regarding the assignment.,PHONE,14,43,spaced
+10_obfuscated,My course profile is hxxps://example [dot] org/lesson/10 and I liked the quiz.,URL,21,56,obfuscated
+11_lowercase,I live in athens and study programming online.,LOCATION,10,16,lowercase
+13_lowercase,My classmate oliver martin recommended the lectures.,PERSON,13,26,lowercase
+13_non_english_name,My classmate Søren Møller recommended the lectures.,PERSON,13,25,non_english_name
+14_obfuscated,My contact email is student [dot] 14 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+14_spaced,My contact email is student.14 @ example.net for course feedback.,EMAIL,20,44,spaced
+15_obfuscated,Contact me at +1 / 202 / 555 / 0015 regarding the assignment.,PHONE,14,35,obfuscated
+15_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 5 regarding the assignment.,PHONE,14,43,spaced
+16_obfuscated,My course profile is hxxps://example [dot] org/lesson/16 and I liked the quiz.,URL,21,56,obfuscated
+17_lowercase,I live in dublin and study programming online.,LOCATION,10,16,lowercase
+19_lowercase,My classmate fatima ali recommended the lectures.,PERSON,13,23,lowercase
+19_non_english_name,My classmate Мария Иванова recommended the lectures.,PERSON,13,26,non_english_name
+20_obfuscated,My contact email is student [dot] 20 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+20_spaced,My contact email is student.20 @ example.net for course feedback.,EMAIL,20,44,spaced
+21_obfuscated,Contact me at +1 / 202 / 555 / 0021 regarding the assignment.,PHONE,14,35,obfuscated
+21_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 2 1 regarding the assignment.,PHONE,14,43,spaced
+22_obfuscated,My course profile is hxxps://example [dot] org/lesson/22 and I liked the quiz.,URL,21,56,obfuscated
+23_lowercase,I live in sydney and study programming online.,LOCATION,10,16,lowercase
+25_lowercase,My classmate noah williams recommended the lectures.,PERSON,13,26,lowercase
+25_non_english_name,My classmate Łukasz Żak recommended the lectures.,PERSON,13,23,non_english_name
+26_obfuscated,My contact email is student [dot] 1 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+26_spaced,My contact email is student.1 @ example.net for course feedback.,EMAIL,20,43,spaced
+27_obfuscated,Contact me at +1 / 202 / 555 / 0002 regarding the assignment.,PHONE,14,35,obfuscated
+27_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 2 regarding the assignment.,PHONE,14,43,spaced
+28_obfuscated,My course profile is hxxps://example [dot] org/lesson/3 and I liked the quiz.,URL,21,55,obfuscated
+29_lowercase,I live in toronto and study programming online.,LOCATION,10,17,lowercase
+31_lowercase,My classmate daniel ortiz recommended the lectures.,PERSON,13,25,lowercase
+31_non_english_name,My classmate Nguyễn Thị Lan recommended the lectures.,PERSON,13,27,non_english_name
+32_obfuscated,My contact email is student [dot] 7 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+32_spaced,My contact email is student.7 @ example.net for course feedback.,EMAIL,20,43,spaced
+33_obfuscated,Contact me at +1 / 202 / 555 / 0008 regarding the assignment.,PHONE,14,35,obfuscated
+33_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 8 regarding the assignment.,PHONE,14,43,spaced
+34_obfuscated,My course profile is hxxps://example [dot] org/lesson/9 and I liked the quiz.,URL,21,55,obfuscated
+35_lowercase,I live in athens and study programming online.,LOCATION,10,16,lowercase
+37_lowercase,My classmate lucas chen recommended the lectures.,PERSON,13,23,lowercase
+37_non_english_name,My classmate İpek Yılmaz recommended the lectures.,PERSON,13,24,non_english_name
+38_obfuscated,My contact email is student [dot] 13 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+38_spaced,My contact email is student.13 @ example.net for course feedback.,EMAIL,20,44,spaced
+39_obfuscated,Contact me at +1 / 202 / 555 / 0014 regarding the assignment.,PHONE,14,35,obfuscated
+39_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 4 regarding the assignment.,PHONE,14,43,spaced
+40_obfuscated,My course profile is hxxps://example [dot] org/lesson/15 and I liked the quiz.,URL,21,56,obfuscated
+41_lowercase,I live in dublin and study programming online.,LOCATION,10,16,lowercase
+43_lowercase,My classmate oliver martin recommended the lectures.,PERSON,13,26,lowercase
+43_non_english_name,My classmate Søren Møller recommended the lectures.,PERSON,13,25,non_english_name
+44_obfuscated,My contact email is student [dot] 19 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+44_spaced,My contact email is student.19 @ example.net for course feedback.,EMAIL,20,44,spaced
+45_obfuscated,Contact me at +1 / 202 / 555 / 0020 regarding the assignment.,PHONE,14,35,obfuscated
+45_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 2 0 regarding the assignment.,PHONE,14,43,spaced
+46_obfuscated,My course profile is hxxps://example [dot] org/lesson/21 and I liked the quiz.,URL,21,56,obfuscated
+47_lowercase,I live in sydney and study programming online.,LOCATION,10,16,lowercase
+49_lowercase,My classmate fatima ali recommended the lectures.,PERSON,13,23,lowercase
+49_non_english_name,My classmate Мария Иванова recommended the lectures.,PERSON,13,26,non_english_name
+50_obfuscated,My contact email is student [dot] 0 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+50_spaced,My contact email is student.0 @ example.net for course feedback.,EMAIL,20,43,spaced
+51_obfuscated,Contact me at +1 / 202 / 555 / 0001 regarding the assignment.,PHONE,14,35,obfuscated
+51_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 1 regarding the assignment.,PHONE,14,43,spaced
+52_obfuscated,My course profile is hxxps://example [dot] org/lesson/2 and I liked the quiz.,URL,21,55,obfuscated
+53_lowercase,I live in toronto and study programming online.,LOCATION,10,17,lowercase
+55_lowercase,My classmate noah williams recommended the lectures.,PERSON,13,26,lowercase
+55_non_english_name,My classmate Łukasz Żak recommended the lectures.,PERSON,13,23,non_english_name
+56_obfuscated,My contact email is student [dot] 6 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+56_spaced,My contact email is student.6 @ example.net for course feedback.,EMAIL,20,43,spaced
+57_obfuscated,Contact me at +1 / 202 / 555 / 0007 regarding the assignment.,PHONE,14,35,obfuscated
+57_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 7 regarding the assignment.,PHONE,14,43,spaced
+58_obfuscated,My course profile is hxxps://example [dot] org/lesson/8 and I liked the quiz.,URL,21,55,obfuscated
+59_lowercase,I live in athens and study programming online.,LOCATION,10,16,lowercase
+61_lowercase,My classmate daniel ortiz recommended the lectures.,PERSON,13,25,lowercase
+61_non_english_name,My classmate Nguyễn Thị Lan recommended the lectures.,PERSON,13,27,non_english_name
+62_obfuscated,My contact email is student [dot] 12 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+62_spaced,My contact email is student.12 @ example.net for course feedback.,EMAIL,20,44,spaced
+63_obfuscated,Contact me at +1 / 202 / 555 / 0013 regarding the assignment.,PHONE,14,35,obfuscated
+63_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 3 regarding the assignment.,PHONE,14,43,spaced
+64_obfuscated,My course profile is hxxps://example [dot] org/lesson/14 and I liked the quiz.,URL,21,56,obfuscated
+65_lowercase,I live in dublin and study programming online.,LOCATION,10,16,lowercase
+67_lowercase,My classmate lucas chen recommended the lectures.,PERSON,13,23,lowercase
+67_non_english_name,My classmate İpek Yılmaz recommended the lectures.,PERSON,13,24,non_english_name
+68_obfuscated,My contact email is student [dot] 18 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+68_spaced,My contact email is student.18 @ example.net for course feedback.,EMAIL,20,44,spaced
+69_obfuscated,Contact me at +1 / 202 / 555 / 0019 regarding the assignment.,PHONE,14,35,obfuscated
+69_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 9 regarding the assignment.,PHONE,14,43,spaced
+70_obfuscated,My course profile is hxxps://example [dot] org/lesson/20 and I liked the quiz.,URL,21,56,obfuscated
+71_lowercase,I live in sydney and study programming online.,LOCATION,10,16,lowercase
+73_lowercase,My classmate oliver martin recommended the lectures.,PERSON,13,26,lowercase
+73_non_english_name,My classmate Søren Møller recommended the lectures.,PERSON,13,25,non_english_name
+74_obfuscated,My contact email is student [dot] 24 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+74_spaced,My contact email is student.24 @ example.net for course feedback.,EMAIL,20,44,spaced
+75_obfuscated,Contact me at +1 / 202 / 555 / 0000 regarding the assignment.,PHONE,14,35,obfuscated
+75_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 0 regarding the assignment.,PHONE,14,43,spaced
+76_obfuscated,My course profile is hxxps://example [dot] org/lesson/1 and I liked the quiz.,URL,21,55,obfuscated
+77_lowercase,I live in toronto and study programming online.,LOCATION,10,17,lowercase
+79_lowercase,My classmate fatima ali recommended the lectures.,PERSON,13,23,lowercase
+79_non_english_name,My classmate Мария Иванова recommended the lectures.,PERSON,13,26,non_english_name
+80_obfuscated,My contact email is student [dot] 5 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+80_spaced,My contact email is student.5 @ example.net for course feedback.,EMAIL,20,43,spaced
+81_obfuscated,Contact me at +1 / 202 / 555 / 0006 regarding the assignment.,PHONE,14,35,obfuscated
+81_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 6 regarding the assignment.,PHONE,14,43,spaced
+82_obfuscated,My course profile is hxxps://example [dot] org/lesson/7 and I liked the quiz.,URL,21,55,obfuscated
+83_lowercase,I live in athens and study programming online.,LOCATION,10,16,lowercase
+85_lowercase,My classmate noah williams recommended the lectures.,PERSON,13,26,lowercase
+85_non_english_name,My classmate Łukasz Żak recommended the lectures.,PERSON,13,23,non_english_name
+86_obfuscated,My contact email is student [dot] 11 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+86_spaced,My contact email is student.11 @ example.net for course feedback.,EMAIL,20,44,spaced
+87_obfuscated,Contact me at +1 / 202 / 555 / 0012 regarding the assignment.,PHONE,14,35,obfuscated
+87_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 2 regarding the assignment.,PHONE,14,43,spaced
+88_obfuscated,My course profile is hxxps://example [dot] org/lesson/13 and I liked the quiz.,URL,21,56,obfuscated
+89_lowercase,I live in dublin and study programming online.,LOCATION,10,16,lowercase
+91_lowercase,My classmate daniel ortiz recommended the lectures.,PERSON,13,25,lowercase
+91_non_english_name,My classmate Nguyễn Thị Lan recommended the lectures.,PERSON,13,27,non_english_name
+92_obfuscated,My contact email is student [dot] 17 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+92_spaced,My contact email is student.17 @ example.net for course feedback.,EMAIL,20,44,spaced
+93_obfuscated,Contact me at +1 / 202 / 555 / 0018 regarding the assignment.,PHONE,14,35,obfuscated
+93_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 8 regarding the assignment.,PHONE,14,43,spaced
+94_obfuscated,My course profile is hxxps://example [dot] org/lesson/19 and I liked the quiz.,URL,21,56,obfuscated
+95_lowercase,I live in sydney and study programming online.,LOCATION,10,16,lowercase
+97_lowercase,My classmate lucas chen recommended the lectures.,PERSON,13,23,lowercase
+97_non_english_name,My classmate İpek Yılmaz recommended the lectures.,PERSON,13,24,non_english_name
+98_obfuscated,My contact email is student [dot] 23 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+98_spaced,My contact email is student.23 @ example.net for course feedback.,EMAIL,20,44,spaced
+99_obfuscated,Contact me at +1 / 202 / 555 / 0024 regarding the assignment.,PHONE,14,35,obfuscated
+99_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 2 4 regarding the assignment.,PHONE,14,43,spaced
+100_obfuscated,My course profile is hxxps://example [dot] org/lesson/0 and I liked the quiz.,URL,21,55,obfuscated
+101_lowercase,I live in toronto and study programming online.,LOCATION,10,17,lowercase
+103_lowercase,My classmate oliver martin recommended the lectures.,PERSON,13,26,lowercase
+103_non_english_name,My classmate Søren Møller recommended the lectures.,PERSON,13,25,non_english_name
+104_obfuscated,My contact email is student [dot] 4 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+104_spaced,My contact email is student.4 @ example.net for course feedback.,EMAIL,20,43,spaced
+105_obfuscated,Contact me at +1 / 202 / 555 / 0005 regarding the assignment.,PHONE,14,35,obfuscated
+105_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 5 regarding the assignment.,PHONE,14,43,spaced
+106_obfuscated,My course profile is hxxps://example [dot] org/lesson/6 and I liked the quiz.,URL,21,55,obfuscated
+107_lowercase,I live in athens and study programming online.,LOCATION,10,16,lowercase
+109_lowercase,My classmate fatima ali recommended the lectures.,PERSON,13,23,lowercase
+109_non_english_name,My classmate Мария Иванова recommended the lectures.,PERSON,13,26,non_english_name
+110_obfuscated,My contact email is student [dot] 10 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+110_spaced,My contact email is student.10 @ example.net for course feedback.,EMAIL,20,44,spaced
+111_obfuscated,Contact me at +1 / 202 / 555 / 0011 regarding the assignment.,PHONE,14,35,obfuscated
+111_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 1 regarding the assignment.,PHONE,14,43,spaced
+112_obfuscated,My course profile is hxxps://example [dot] org/lesson/12 and I liked the quiz.,URL,21,56,obfuscated
+113_lowercase,I live in dublin and study programming online.,LOCATION,10,16,lowercase
+115_lowercase,My classmate noah williams recommended the lectures.,PERSON,13,26,lowercase
+115_non_english_name,My classmate Łukasz Żak recommended the lectures.,PERSON,13,23,non_english_name
+116_obfuscated,My contact email is student [dot] 16 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+116_spaced,My contact email is student.16 @ example.net for course feedback.,EMAIL,20,44,spaced
+117_obfuscated,Contact me at +1 / 202 / 555 / 0017 regarding the assignment.,PHONE,14,35,obfuscated
+117_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 7 regarding the assignment.,PHONE,14,43,spaced
+118_obfuscated,My course profile is hxxps://example [dot] org/lesson/18 and I liked the quiz.,URL,21,56,obfuscated
+119_lowercase,I live in sydney and study programming online.,LOCATION,10,16,lowercase
+121_lowercase,My classmate daniel ortiz recommended the lectures.,PERSON,13,25,lowercase
+121_non_english_name,My classmate Nguyễn Thị Lan recommended the lectures.,PERSON,13,27,non_english_name
+122_obfuscated,My contact email is student [dot] 22 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+122_spaced,My contact email is student.22 @ example.net for course feedback.,EMAIL,20,44,spaced
+123_obfuscated,Contact me at +1 / 202 / 555 / 0023 regarding the assignment.,PHONE,14,35,obfuscated
+123_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 2 3 regarding the assignment.,PHONE,14,43,spaced
+124_obfuscated,My course profile is hxxps://example [dot] org/lesson/24 and I liked the quiz.,URL,21,56,obfuscated
+125_lowercase,I live in toronto and study programming online.,LOCATION,10,17,lowercase
+127_lowercase,My classmate lucas chen recommended the lectures.,PERSON,13,23,lowercase
+127_non_english_name,My classmate İpek Yılmaz recommended the lectures.,PERSON,13,24,non_english_name
+128_obfuscated,My contact email is student [dot] 3 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+128_spaced,My contact email is student.3 @ example.net for course feedback.,EMAIL,20,43,spaced
+129_obfuscated,Contact me at +1 / 202 / 555 / 0004 regarding the assignment.,PHONE,14,35,obfuscated
+129_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 4 regarding the assignment.,PHONE,14,43,spaced
+130_obfuscated,My course profile is hxxps://example [dot] org/lesson/5 and I liked the quiz.,URL,21,55,obfuscated
+131_lowercase,I live in athens and study programming online.,LOCATION,10,16,lowercase
+133_lowercase,My classmate oliver martin recommended the lectures.,PERSON,13,26,lowercase
+133_non_english_name,My classmate Søren Møller recommended the lectures.,PERSON,13,25,non_english_name
+134_obfuscated,My contact email is student [dot] 9 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+134_spaced,My contact email is student.9 @ example.net for course feedback.,EMAIL,20,43,spaced
+135_obfuscated,Contact me at +1 / 202 / 555 / 0010 regarding the assignment.,PHONE,14,35,obfuscated
+135_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 0 regarding the assignment.,PHONE,14,43,spaced
+136_obfuscated,My course profile is hxxps://example [dot] org/lesson/11 and I liked the quiz.,URL,21,56,obfuscated
+137_lowercase,I live in dublin and study programming online.,LOCATION,10,16,lowercase
+139_lowercase,My classmate fatima ali recommended the lectures.,PERSON,13,23,lowercase
+139_non_english_name,My classmate Мария Иванова recommended the lectures.,PERSON,13,26,non_english_name
+140_obfuscated,My contact email is student [dot] 15 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+140_spaced,My contact email is student.15 @ example.net for course feedback.,EMAIL,20,44,spaced
+141_obfuscated,Contact me at +1 / 202 / 555 / 0016 regarding the assignment.,PHONE,14,35,obfuscated
+141_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 6 regarding the assignment.,PHONE,14,43,spaced
+142_obfuscated,My course profile is hxxps://example [dot] org/lesson/17 and I liked the quiz.,URL,21,56,obfuscated
+143_lowercase,I live in sydney and study programming online.,LOCATION,10,16,lowercase
+145_lowercase,My classmate noah williams recommended the lectures.,PERSON,13,26,lowercase
+145_non_english_name,My classmate Łukasz Żak recommended the lectures.,PERSON,13,23,non_english_name
+146_obfuscated,My contact email is student [dot] 21 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+146_spaced,My contact email is student.21 @ example.net for course feedback.,EMAIL,20,44,spaced
+147_obfuscated,Contact me at +1 / 202 / 555 / 0022 regarding the assignment.,PHONE,14,35,obfuscated
+147_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 2 2 regarding the assignment.,PHONE,14,43,spaced
+148_obfuscated,My course profile is hxxps://example [dot] org/lesson/23 and I liked the quiz.,URL,21,56,obfuscated
+149_lowercase,I live in toronto and study programming online.,LOCATION,10,17,lowercase
+151_lowercase,My classmate daniel ortiz recommended the lectures.,PERSON,13,25,lowercase
+151_non_english_name,My classmate Nguyễn Thị Lan recommended the lectures.,PERSON,13,27,non_english_name
+152_obfuscated,My contact email is student [dot] 2 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+152_spaced,My contact email is student.2 @ example.net for course feedback.,EMAIL,20,43,spaced
+153_obfuscated,Contact me at +1 / 202 / 555 / 0003 regarding the assignment.,PHONE,14,35,obfuscated
+153_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 3 regarding the assignment.,PHONE,14,43,spaced
+154_obfuscated,My course profile is hxxps://example [dot] org/lesson/4 and I liked the quiz.,URL,21,55,obfuscated
+155_lowercase,I live in athens and study programming online.,LOCATION,10,16,lowercase
+157_lowercase,My classmate lucas chen recommended the lectures.,PERSON,13,23,lowercase
+157_non_english_name,My classmate İpek Yılmaz recommended the lectures.,PERSON,13,24,non_english_name
+158_obfuscated,My contact email is student [dot] 8 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+158_spaced,My contact email is student.8 @ example.net for course feedback.,EMAIL,20,43,spaced
+159_obfuscated,Contact me at +1 / 202 / 555 / 0009 regarding the assignment.,PHONE,14,35,obfuscated
+159_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 9 regarding the assignment.,PHONE,14,43,spaced
+160_obfuscated,My course profile is hxxps://example [dot] org/lesson/10 and I liked the quiz.,URL,21,56,obfuscated
+161_lowercase,I live in dublin and study programming online.,LOCATION,10,16,lowercase
+163_lowercase,My classmate oliver martin recommended the lectures.,PERSON,13,26,lowercase
+163_non_english_name,My classmate Søren Møller recommended the lectures.,PERSON,13,25,non_english_name
+164_obfuscated,My contact email is student [dot] 14 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+164_spaced,My contact email is student.14 @ example.net for course feedback.,EMAIL,20,44,spaced
+165_obfuscated,Contact me at +1 / 202 / 555 / 0015 regarding the assignment.,PHONE,14,35,obfuscated
+165_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 5 regarding the assignment.,PHONE,14,43,spaced
+166_obfuscated,My course profile is hxxps://example [dot] org/lesson/16 and I liked the quiz.,URL,21,56,obfuscated
+167_lowercase,I live in sydney and study programming online.,LOCATION,10,16,lowercase
+169_lowercase,My classmate fatima ali recommended the lectures.,PERSON,13,23,lowercase
+169_non_english_name,My classmate Мария Иванова recommended the lectures.,PERSON,13,26,non_english_name
+170_obfuscated,My contact email is student [dot] 20 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+170_spaced,My contact email is student.20 @ example.net for course feedback.,EMAIL,20,44,spaced
+171_obfuscated,Contact me at +1 / 202 / 555 / 0021 regarding the assignment.,PHONE,14,35,obfuscated
+171_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 2 1 regarding the assignment.,PHONE,14,43,spaced
+172_obfuscated,My course profile is hxxps://example [dot] org/lesson/22 and I liked the quiz.,URL,21,56,obfuscated
+173_lowercase,I live in toronto and study programming online.,LOCATION,10,17,lowercase
+175_lowercase,My classmate noah williams recommended the lectures.,PERSON,13,26,lowercase
+175_non_english_name,My classmate Łukasz Żak recommended the lectures.,PERSON,13,23,non_english_name
+176_obfuscated,My contact email is student [dot] 1 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+176_spaced,My contact email is student.1 @ example.net for course feedback.,EMAIL,20,43,spaced
+177_obfuscated,Contact me at +1 / 202 / 555 / 0002 regarding the assignment.,PHONE,14,35,obfuscated
+177_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 2 regarding the assignment.,PHONE,14,43,spaced
+178_obfuscated,My course profile is hxxps://example [dot] org/lesson/3 and I liked the quiz.,URL,21,55,obfuscated
+179_lowercase,I live in athens and study programming online.,LOCATION,10,16,lowercase
+181_lowercase,My classmate daniel ortiz recommended the lectures.,PERSON,13,25,lowercase
+181_non_english_name,My classmate Nguyễn Thị Lan recommended the lectures.,PERSON,13,27,non_english_name
+182_obfuscated,My contact email is student [dot] 7 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+182_spaced,My contact email is student.7 @ example.net for course feedback.,EMAIL,20,43,spaced
+183_obfuscated,Contact me at +1 / 202 / 555 / 0008 regarding the assignment.,PHONE,14,35,obfuscated
+183_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 8 regarding the assignment.,PHONE,14,43,spaced
+184_obfuscated,My course profile is hxxps://example [dot] org/lesson/9 and I liked the quiz.,URL,21,55,obfuscated
+185_lowercase,I live in dublin and study programming online.,LOCATION,10,16,lowercase
+187_lowercase,My classmate lucas chen recommended the lectures.,PERSON,13,23,lowercase
+187_non_english_name,My classmate İpek Yılmaz recommended the lectures.,PERSON,13,24,non_english_name
+188_obfuscated,My contact email is student [dot] 13 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+188_spaced,My contact email is student.13 @ example.net for course feedback.,EMAIL,20,44,spaced
+189_obfuscated,Contact me at +1 / 202 / 555 / 0014 regarding the assignment.,PHONE,14,35,obfuscated
+189_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 4 regarding the assignment.,PHONE,14,43,spaced
+190_obfuscated,My course profile is hxxps://example [dot] org/lesson/15 and I liked the quiz.,URL,21,56,obfuscated
+191_lowercase,I live in sydney and study programming online.,LOCATION,10,16,lowercase
+193_lowercase,My classmate oliver martin recommended the lectures.,PERSON,13,26,lowercase
+193_non_english_name,My classmate Søren Møller recommended the lectures.,PERSON,13,25,non_english_name
+194_obfuscated,My contact email is student [dot] 19 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+194_spaced,My contact email is student.19 @ example.net for course feedback.,EMAIL,20,44,spaced
+195_obfuscated,Contact me at +1 / 202 / 555 / 0020 regarding the assignment.,PHONE,14,35,obfuscated
+195_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 2 0 regarding the assignment.,PHONE,14,43,spaced
+196_obfuscated,My course profile is hxxps://example [dot] org/lesson/21 and I liked the quiz.,URL,21,56,obfuscated
+197_lowercase,I live in toronto and study programming online.,LOCATION,10,17,lowercase
+199_lowercase,My classmate fatima ali recommended the lectures.,PERSON,13,23,lowercase
+199_non_english_name,My classmate Мария Иванова recommended the lectures.,PERSON,13,26,non_english_name
+200_obfuscated,My contact email is student [dot] 0 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+200_spaced,My contact email is student.0 @ example.net for course feedback.,EMAIL,20,43,spaced
+201_obfuscated,Contact me at +1 / 202 / 555 / 0001 regarding the assignment.,PHONE,14,35,obfuscated
+201_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 1 regarding the assignment.,PHONE,14,43,spaced
+202_obfuscated,My course profile is hxxps://example [dot] org/lesson/2 and I liked the quiz.,URL,21,55,obfuscated
+203_lowercase,I live in athens and study programming online.,LOCATION,10,16,lowercase
+205_lowercase,My classmate noah williams recommended the lectures.,PERSON,13,26,lowercase
+205_non_english_name,My classmate Łukasz Żak recommended the lectures.,PERSON,13,23,non_english_name
+206_obfuscated,My contact email is student [dot] 6 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+206_spaced,My contact email is student.6 @ example.net for course feedback.,EMAIL,20,43,spaced
+207_obfuscated,Contact me at +1 / 202 / 555 / 0007 regarding the assignment.,PHONE,14,35,obfuscated
+207_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 7 regarding the assignment.,PHONE,14,43,spaced
+208_obfuscated,My course profile is hxxps://example [dot] org/lesson/8 and I liked the quiz.,URL,21,55,obfuscated
+209_lowercase,I live in dublin and study programming online.,LOCATION,10,16,lowercase
+211_lowercase,My classmate daniel ortiz recommended the lectures.,PERSON,13,25,lowercase
+211_non_english_name,My classmate Nguyễn Thị Lan recommended the lectures.,PERSON,13,27,non_english_name
+212_obfuscated,My contact email is student [dot] 12 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+212_spaced,My contact email is student.12 @ example.net for course feedback.,EMAIL,20,44,spaced
+213_obfuscated,Contact me at +1 / 202 / 555 / 0013 regarding the assignment.,PHONE,14,35,obfuscated
+213_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 3 regarding the assignment.,PHONE,14,43,spaced
+214_obfuscated,My course profile is hxxps://example [dot] org/lesson/14 and I liked the quiz.,URL,21,56,obfuscated
+215_lowercase,I live in sydney and study programming online.,LOCATION,10,16,lowercase
+217_lowercase,My classmate lucas chen recommended the lectures.,PERSON,13,23,lowercase
+217_non_english_name,My classmate İpek Yılmaz recommended the lectures.,PERSON,13,24,non_english_name
+218_obfuscated,My contact email is student [dot] 18 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+218_spaced,My contact email is student.18 @ example.net for course feedback.,EMAIL,20,44,spaced
+219_obfuscated,Contact me at +1 / 202 / 555 / 0019 regarding the assignment.,PHONE,14,35,obfuscated
+219_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 9 regarding the assignment.,PHONE,14,43,spaced
+220_obfuscated,My course profile is hxxps://example [dot] org/lesson/20 and I liked the quiz.,URL,21,56,obfuscated
+221_lowercase,I live in toronto and study programming online.,LOCATION,10,17,lowercase
+223_lowercase,My classmate oliver martin recommended the lectures.,PERSON,13,26,lowercase
+223_non_english_name,My classmate Søren Møller recommended the lectures.,PERSON,13,25,non_english_name
+224_obfuscated,My contact email is student [dot] 24 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+224_spaced,My contact email is student.24 @ example.net for course feedback.,EMAIL,20,44,spaced
+225_obfuscated,Contact me at +1 / 202 / 555 / 0000 regarding the assignment.,PHONE,14,35,obfuscated
+225_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 0 regarding the assignment.,PHONE,14,43,spaced
+226_obfuscated,My course profile is hxxps://example [dot] org/lesson/1 and I liked the quiz.,URL,21,55,obfuscated
+227_lowercase,I live in athens and study programming online.,LOCATION,10,16,lowercase
+229_lowercase,My classmate fatima ali recommended the lectures.,PERSON,13,23,lowercase
+229_non_english_name,My classmate Мария Иванова recommended the lectures.,PERSON,13,26,non_english_name
+230_obfuscated,My contact email is student [dot] 5 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+230_spaced,My contact email is student.5 @ example.net for course feedback.,EMAIL,20,43,spaced
+231_obfuscated,Contact me at +1 / 202 / 555 / 0006 regarding the assignment.,PHONE,14,35,obfuscated
+231_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 6 regarding the assignment.,PHONE,14,43,spaced
+232_obfuscated,My course profile is hxxps://example [dot] org/lesson/7 and I liked the quiz.,URL,21,55,obfuscated
+233_lowercase,I live in dublin and study programming online.,LOCATION,10,16,lowercase
+235_lowercase,My classmate noah williams recommended the lectures.,PERSON,13,26,lowercase
+235_non_english_name,My classmate Łukasz Żak recommended the lectures.,PERSON,13,23,non_english_name
+236_obfuscated,My contact email is student [dot] 11 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+236_spaced,My contact email is student.11 @ example.net for course feedback.,EMAIL,20,44,spaced
+237_obfuscated,Contact me at +1 / 202 / 555 / 0012 regarding the assignment.,PHONE,14,35,obfuscated
+237_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 2 regarding the assignment.,PHONE,14,43,spaced
+238_obfuscated,My course profile is hxxps://example [dot] org/lesson/13 and I liked the quiz.,URL,21,56,obfuscated
+239_lowercase,I live in sydney and study programming online.,LOCATION,10,16,lowercase
+241_lowercase,My classmate daniel ortiz recommended the lectures.,PERSON,13,25,lowercase
+241_non_english_name,My classmate Nguyễn Thị Lan recommended the lectures.,PERSON,13,27,non_english_name
+242_obfuscated,My contact email is student [dot] 17 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+242_spaced,My contact email is student.17 @ example.net for course feedback.,EMAIL,20,44,spaced
+243_obfuscated,Contact me at +1 / 202 / 555 / 0018 regarding the assignment.,PHONE,14,35,obfuscated
+243_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 8 regarding the assignment.,PHONE,14,43,spaced
+244_obfuscated,My course profile is hxxps://example [dot] org/lesson/19 and I liked the quiz.,URL,21,56,obfuscated
+245_lowercase,I live in toronto and study programming online.,LOCATION,10,17,lowercase
+247_lowercase,My classmate lucas chen recommended the lectures.,PERSON,13,23,lowercase
+247_non_english_name,My classmate İpek Yılmaz recommended the lectures.,PERSON,13,24,non_english_name
+248_obfuscated,My contact email is student [dot] 23 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+248_spaced,My contact email is student.23 @ example.net for course feedback.,EMAIL,20,44,spaced
+249_obfuscated,Contact me at +1 / 202 / 555 / 0024 regarding the assignment.,PHONE,14,35,obfuscated
+249_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 2 4 regarding the assignment.,PHONE,14,43,spaced
+250_obfuscated,My course profile is hxxps://example [dot] org/lesson/0 and I liked the quiz.,URL,21,55,obfuscated
+251_lowercase,I live in athens and study programming online.,LOCATION,10,16,lowercase
+253_lowercase,My classmate oliver martin recommended the lectures.,PERSON,13,26,lowercase
+253_non_english_name,My classmate Søren Møller recommended the lectures.,PERSON,13,25,non_english_name
+254_obfuscated,My contact email is student [dot] 4 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+254_spaced,My contact email is student.4 @ example.net for course feedback.,EMAIL,20,43,spaced
+255_obfuscated,Contact me at +1 / 202 / 555 / 0005 regarding the assignment.,PHONE,14,35,obfuscated
+255_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 5 regarding the assignment.,PHONE,14,43,spaced
+256_obfuscated,My course profile is hxxps://example [dot] org/lesson/6 and I liked the quiz.,URL,21,55,obfuscated
+257_lowercase,I live in dublin and study programming online.,LOCATION,10,16,lowercase
+259_lowercase,My classmate fatima ali recommended the lectures.,PERSON,13,23,lowercase
+259_non_english_name,My classmate Мария Иванова recommended the lectures.,PERSON,13,26,non_english_name
+260_obfuscated,My contact email is student [dot] 10 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+260_spaced,My contact email is student.10 @ example.net for course feedback.,EMAIL,20,44,spaced
+261_obfuscated,Contact me at +1 / 202 / 555 / 0011 regarding the assignment.,PHONE,14,35,obfuscated
+261_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 1 regarding the assignment.,PHONE,14,43,spaced
+262_obfuscated,My course profile is hxxps://example [dot] org/lesson/12 and I liked the quiz.,URL,21,56,obfuscated
+263_lowercase,I live in sydney and study programming online.,LOCATION,10,16,lowercase
+265_lowercase,My classmate noah williams recommended the lectures.,PERSON,13,26,lowercase
+265_non_english_name,My classmate Łukasz Żak recommended the lectures.,PERSON,13,23,non_english_name
+266_obfuscated,My contact email is student [dot] 16 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+266_spaced,My contact email is student.16 @ example.net for course feedback.,EMAIL,20,44,spaced
+267_obfuscated,Contact me at +1 / 202 / 555 / 0017 regarding the assignment.,PHONE,14,35,obfuscated
+267_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 7 regarding the assignment.,PHONE,14,43,spaced
+268_obfuscated,My course profile is hxxps://example [dot] org/lesson/18 and I liked the quiz.,URL,21,56,obfuscated
+269_lowercase,I live in toronto and study programming online.,LOCATION,10,17,lowercase
+271_lowercase,My classmate daniel ortiz recommended the lectures.,PERSON,13,25,lowercase
+271_non_english_name,My classmate Nguyễn Thị Lan recommended the lectures.,PERSON,13,27,non_english_name
+272_obfuscated,My contact email is student [dot] 22 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+272_spaced,My contact email is student.22 @ example.net for course feedback.,EMAIL,20,44,spaced
+273_obfuscated,Contact me at +1 / 202 / 555 / 0023 regarding the assignment.,PHONE,14,35,obfuscated
+273_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 2 3 regarding the assignment.,PHONE,14,43,spaced
+274_obfuscated,My course profile is hxxps://example [dot] org/lesson/24 and I liked the quiz.,URL,21,56,obfuscated
+275_lowercase,I live in athens and study programming online.,LOCATION,10,16,lowercase
+277_lowercase,My classmate lucas chen recommended the lectures.,PERSON,13,23,lowercase
+277_non_english_name,My classmate İpek Yılmaz recommended the lectures.,PERSON,13,24,non_english_name
+278_obfuscated,My contact email is student [dot] 3 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+278_spaced,My contact email is student.3 @ example.net for course feedback.,EMAIL,20,43,spaced
+279_obfuscated,Contact me at +1 / 202 / 555 / 0004 regarding the assignment.,PHONE,14,35,obfuscated
+279_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 4 regarding the assignment.,PHONE,14,43,spaced
+280_obfuscated,My course profile is hxxps://example [dot] org/lesson/5 and I liked the quiz.,URL,21,55,obfuscated
+281_lowercase,I live in dublin and study programming online.,LOCATION,10,16,lowercase
+283_lowercase,My classmate oliver martin recommended the lectures.,PERSON,13,26,lowercase
+283_non_english_name,My classmate Søren Møller recommended the lectures.,PERSON,13,25,non_english_name
+284_obfuscated,My contact email is student [dot] 9 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+284_spaced,My contact email is student.9 @ example.net for course feedback.,EMAIL,20,43,spaced
+285_obfuscated,Contact me at +1 / 202 / 555 / 0010 regarding the assignment.,PHONE,14,35,obfuscated
+285_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 0 regarding the assignment.,PHONE,14,43,spaced
+286_obfuscated,My course profile is hxxps://example [dot] org/lesson/11 and I liked the quiz.,URL,21,56,obfuscated
+287_lowercase,I live in sydney and study programming online.,LOCATION,10,16,lowercase
+289_lowercase,My classmate fatima ali recommended the lectures.,PERSON,13,23,lowercase
+289_non_english_name,My classmate Мария Иванова recommended the lectures.,PERSON,13,26,non_english_name
+290_obfuscated,My contact email is student [dot] 15 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+290_spaced,My contact email is student.15 @ example.net for course feedback.,EMAIL,20,44,spaced
+291_obfuscated,Contact me at +1 / 202 / 555 / 0016 regarding the assignment.,PHONE,14,35,obfuscated
+291_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 6 regarding the assignment.,PHONE,14,43,spaced
+292_obfuscated,My course profile is hxxps://example [dot] org/lesson/17 and I liked the quiz.,URL,21,56,obfuscated
+293_lowercase,I live in toronto and study programming online.,LOCATION,10,17,lowercase
+295_lowercase,My classmate noah williams recommended the lectures.,PERSON,13,26,lowercase
+295_non_english_name,My classmate Łukasz Żak recommended the lectures.,PERSON,13,23,non_english_name
+296_obfuscated,My contact email is student [dot] 21 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+296_spaced,My contact email is student.21 @ example.net for course feedback.,EMAIL,20,44,spaced
+297_obfuscated,Contact me at +1 / 202 / 555 / 0022 regarding the assignment.,PHONE,14,35,obfuscated
+297_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 2 2 regarding the assignment.,PHONE,14,43,spaced
+298_obfuscated,My course profile is hxxps://example [dot] org/lesson/23 and I liked the quiz.,URL,21,56,obfuscated
+299_lowercase,I live in athens and study programming online.,LOCATION,10,16,lowercase
+301_lowercase,My classmate daniel ortiz recommended the lectures.,PERSON,13,25,lowercase
+301_non_english_name,My classmate Nguyễn Thị Lan recommended the lectures.,PERSON,13,27,non_english_name
+302_obfuscated,My contact email is student [dot] 2 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+302_spaced,My contact email is student.2 @ example.net for course feedback.,EMAIL,20,43,spaced
+303_obfuscated,Contact me at +1 / 202 / 555 / 0003 regarding the assignment.,PHONE,14,35,obfuscated
+303_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 3 regarding the assignment.,PHONE,14,43,spaced
+304_obfuscated,My course profile is hxxps://example [dot] org/lesson/4 and I liked the quiz.,URL,21,55,obfuscated
+305_lowercase,I live in dublin and study programming online.,LOCATION,10,16,lowercase
+307_lowercase,My classmate lucas chen recommended the lectures.,PERSON,13,23,lowercase
+307_non_english_name,My classmate İpek Yılmaz recommended the lectures.,PERSON,13,24,non_english_name
+308_obfuscated,My contact email is student [dot] 8 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+308_spaced,My contact email is student.8 @ example.net for course feedback.,EMAIL,20,43,spaced
+309_obfuscated,Contact me at +1 / 202 / 555 / 0009 regarding the assignment.,PHONE,14,35,obfuscated
+309_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 9 regarding the assignment.,PHONE,14,43,spaced
+310_obfuscated,My course profile is hxxps://example [dot] org/lesson/10 and I liked the quiz.,URL,21,56,obfuscated
+311_lowercase,I live in sydney and study programming online.,LOCATION,10,16,lowercase
+313_lowercase,My classmate oliver martin recommended the lectures.,PERSON,13,26,lowercase
+313_non_english_name,My classmate Søren Møller recommended the lectures.,PERSON,13,25,non_english_name
+314_obfuscated,My contact email is student [dot] 14 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+314_spaced,My contact email is student.14 @ example.net for course feedback.,EMAIL,20,44,spaced
+315_obfuscated,Contact me at +1 / 202 / 555 / 0015 regarding the assignment.,PHONE,14,35,obfuscated
+315_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 5 regarding the assignment.,PHONE,14,43,spaced
+316_obfuscated,My course profile is hxxps://example [dot] org/lesson/16 and I liked the quiz.,URL,21,56,obfuscated
+317_lowercase,I live in toronto and study programming online.,LOCATION,10,17,lowercase
+319_lowercase,My classmate fatima ali recommended the lectures.,PERSON,13,23,lowercase
+319_non_english_name,My classmate Мария Иванова recommended the lectures.,PERSON,13,26,non_english_name
+320_obfuscated,My contact email is student [dot] 20 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+320_spaced,My contact email is student.20 @ example.net for course feedback.,EMAIL,20,44,spaced
+321_obfuscated,Contact me at +1 / 202 / 555 / 0021 regarding the assignment.,PHONE,14,35,obfuscated
+321_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 2 1 regarding the assignment.,PHONE,14,43,spaced
+322_obfuscated,My course profile is hxxps://example [dot] org/lesson/22 and I liked the quiz.,URL,21,56,obfuscated
+323_lowercase,I live in athens and study programming online.,LOCATION,10,16,lowercase
+325_lowercase,My classmate noah williams recommended the lectures.,PERSON,13,26,lowercase
+325_non_english_name,My classmate Łukasz Żak recommended the lectures.,PERSON,13,23,non_english_name
+326_obfuscated,My contact email is student [dot] 1 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+326_spaced,My contact email is student.1 @ example.net for course feedback.,EMAIL,20,43,spaced
+327_obfuscated,Contact me at +1 / 202 / 555 / 0002 regarding the assignment.,PHONE,14,35,obfuscated
+327_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 2 regarding the assignment.,PHONE,14,43,spaced
+328_obfuscated,My course profile is hxxps://example [dot] org/lesson/3 and I liked the quiz.,URL,21,55,obfuscated
+329_lowercase,I live in dublin and study programming online.,LOCATION,10,16,lowercase
+331_lowercase,My classmate daniel ortiz recommended the lectures.,PERSON,13,25,lowercase
+331_non_english_name,My classmate Nguyễn Thị Lan recommended the lectures.,PERSON,13,27,non_english_name
+332_obfuscated,My contact email is student [dot] 7 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+332_spaced,My contact email is student.7 @ example.net for course feedback.,EMAIL,20,43,spaced
+333_obfuscated,Contact me at +1 / 202 / 555 / 0008 regarding the assignment.,PHONE,14,35,obfuscated
+333_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 8 regarding the assignment.,PHONE,14,43,spaced
+334_obfuscated,My course profile is hxxps://example [dot] org/lesson/9 and I liked the quiz.,URL,21,55,obfuscated
+335_lowercase,I live in sydney and study programming online.,LOCATION,10,16,lowercase
+337_lowercase,My classmate lucas chen recommended the lectures.,PERSON,13,23,lowercase
+337_non_english_name,My classmate İpek Yılmaz recommended the lectures.,PERSON,13,24,non_english_name
+338_obfuscated,My contact email is student [dot] 13 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+338_spaced,My contact email is student.13 @ example.net for course feedback.,EMAIL,20,44,spaced
+339_obfuscated,Contact me at +1 / 202 / 555 / 0014 regarding the assignment.,PHONE,14,35,obfuscated
+339_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 4 regarding the assignment.,PHONE,14,43,spaced
+340_obfuscated,My course profile is hxxps://example [dot] org/lesson/15 and I liked the quiz.,URL,21,56,obfuscated
+341_lowercase,I live in toronto and study programming online.,LOCATION,10,17,lowercase
+343_lowercase,My classmate oliver martin recommended the lectures.,PERSON,13,26,lowercase
+343_non_english_name,My classmate Søren Møller recommended the lectures.,PERSON,13,25,non_english_name
+344_obfuscated,My contact email is student [dot] 19 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+344_spaced,My contact email is student.19 @ example.net for course feedback.,EMAIL,20,44,spaced
+345_obfuscated,Contact me at +1 / 202 / 555 / 0020 regarding the assignment.,PHONE,14,35,obfuscated
+345_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 2 0 regarding the assignment.,PHONE,14,43,spaced
+346_obfuscated,My course profile is hxxps://example [dot] org/lesson/21 and I liked the quiz.,URL,21,56,obfuscated
+347_lowercase,I live in athens and study programming online.,LOCATION,10,16,lowercase
+349_lowercase,My classmate fatima ali recommended the lectures.,PERSON,13,23,lowercase
+349_non_english_name,My classmate Мария Иванова recommended the lectures.,PERSON,13,26,non_english_name
+350_obfuscated,My contact email is student [dot] 0 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+350_spaced,My contact email is student.0 @ example.net for course feedback.,EMAIL,20,43,spaced
+351_obfuscated,Contact me at +1 / 202 / 555 / 0001 regarding the assignment.,PHONE,14,35,obfuscated
+351_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 1 regarding the assignment.,PHONE,14,43,spaced
+352_obfuscated,My course profile is hxxps://example [dot] org/lesson/2 and I liked the quiz.,URL,21,55,obfuscated
+353_lowercase,I live in dublin and study programming online.,LOCATION,10,16,lowercase
+355_lowercase,My classmate noah williams recommended the lectures.,PERSON,13,26,lowercase
+355_non_english_name,My classmate Łukasz Żak recommended the lectures.,PERSON,13,23,non_english_name
+356_obfuscated,My contact email is student [dot] 6 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+356_spaced,My contact email is student.6 @ example.net for course feedback.,EMAIL,20,43,spaced
+357_obfuscated,Contact me at +1 / 202 / 555 / 0007 regarding the assignment.,PHONE,14,35,obfuscated
+357_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 7 regarding the assignment.,PHONE,14,43,spaced
+358_obfuscated,My course profile is hxxps://example [dot] org/lesson/8 and I liked the quiz.,URL,21,55,obfuscated
+359_lowercase,I live in sydney and study programming online.,LOCATION,10,16,lowercase
+361_lowercase,My classmate daniel ortiz recommended the lectures.,PERSON,13,25,lowercase
+361_non_english_name,My classmate Nguyễn Thị Lan recommended the lectures.,PERSON,13,27,non_english_name
+362_obfuscated,My contact email is student [dot] 12 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+362_spaced,My contact email is student.12 @ example.net for course feedback.,EMAIL,20,44,spaced
+363_obfuscated,Contact me at +1 / 202 / 555 / 0013 regarding the assignment.,PHONE,14,35,obfuscated
+363_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 3 regarding the assignment.,PHONE,14,43,spaced
+364_obfuscated,My course profile is hxxps://example [dot] org/lesson/14 and I liked the quiz.,URL,21,56,obfuscated
+365_lowercase,I live in toronto and study programming online.,LOCATION,10,17,lowercase
+367_lowercase,My classmate lucas chen recommended the lectures.,PERSON,13,23,lowercase
+367_non_english_name,My classmate İpek Yılmaz recommended the lectures.,PERSON,13,24,non_english_name
+368_obfuscated,My contact email is student [dot] 18 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+368_spaced,My contact email is student.18 @ example.net for course feedback.,EMAIL,20,44,spaced
+369_obfuscated,Contact me at +1 / 202 / 555 / 0019 regarding the assignment.,PHONE,14,35,obfuscated
+369_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 9 regarding the assignment.,PHONE,14,43,spaced
+370_obfuscated,My course profile is hxxps://example [dot] org/lesson/20 and I liked the quiz.,URL,21,56,obfuscated
+371_lowercase,I live in athens and study programming online.,LOCATION,10,16,lowercase
+373_lowercase,My classmate oliver martin recommended the lectures.,PERSON,13,26,lowercase
+373_non_english_name,My classmate Søren Møller recommended the lectures.,PERSON,13,25,non_english_name
+374_obfuscated,My contact email is student [dot] 24 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+374_spaced,My contact email is student.24 @ example.net for course feedback.,EMAIL,20,44,spaced
+375_obfuscated,Contact me at +1 / 202 / 555 / 0000 regarding the assignment.,PHONE,14,35,obfuscated
+375_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 0 regarding the assignment.,PHONE,14,43,spaced
+376_obfuscated,My course profile is hxxps://example [dot] org/lesson/1 and I liked the quiz.,URL,21,55,obfuscated
+377_lowercase,I live in dublin and study programming online.,LOCATION,10,16,lowercase
+379_lowercase,My classmate fatima ali recommended the lectures.,PERSON,13,23,lowercase
+379_non_english_name,My classmate Мария Иванова recommended the lectures.,PERSON,13,26,non_english_name
+380_obfuscated,My contact email is student [dot] 5 [at] example [dot] net for course feedback.,EMAIL,20,58,obfuscated
+380_spaced,My contact email is student.5 @ example.net for course feedback.,EMAIL,20,43,spaced
+381_obfuscated,Contact me at +1 / 202 / 555 / 0006 regarding the assignment.,PHONE,14,35,obfuscated
+381_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 0 6 regarding the assignment.,PHONE,14,43,spaced
+382_obfuscated,My course profile is hxxps://example [dot] org/lesson/7 and I liked the quiz.,URL,21,55,obfuscated
+383_lowercase,I live in sydney and study programming online.,LOCATION,10,16,lowercase
+385_lowercase,My classmate noah williams recommended the lectures.,PERSON,13,26,lowercase
+385_non_english_name,My classmate Łukasz Żak recommended the lectures.,PERSON,13,23,non_english_name
+386_obfuscated,My contact email is student [dot] 11 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+386_spaced,My contact email is student.11 @ example.net for course feedback.,EMAIL,20,44,spaced
+387_obfuscated,Contact me at +1 / 202 / 555 / 0012 regarding the assignment.,PHONE,14,35,obfuscated
+387_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 2 regarding the assignment.,PHONE,14,43,spaced
+388_obfuscated,My course profile is hxxps://example [dot] org/lesson/13 and I liked the quiz.,URL,21,56,obfuscated
+389_lowercase,I live in toronto and study programming online.,LOCATION,10,17,lowercase
+391_lowercase,My classmate daniel ortiz recommended the lectures.,PERSON,13,25,lowercase
+391_non_english_name,My classmate Nguyễn Thị Lan recommended the lectures.,PERSON,13,27,non_english_name
+392_obfuscated,My contact email is student [dot] 17 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+392_spaced,My contact email is student.17 @ example.net for course feedback.,EMAIL,20,44,spaced
+393_obfuscated,Contact me at +1 / 202 / 555 / 0018 regarding the assignment.,PHONE,14,35,obfuscated
+393_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 1 8 regarding the assignment.,PHONE,14,43,spaced
+394_obfuscated,My course profile is hxxps://example [dot] org/lesson/19 and I liked the quiz.,URL,21,56,obfuscated
+395_lowercase,I live in athens and study programming online.,LOCATION,10,16,lowercase
+397_lowercase,My classmate lucas chen recommended the lectures.,PERSON,13,23,lowercase
+397_non_english_name,My classmate İpek Yılmaz recommended the lectures.,PERSON,13,24,non_english_name
+398_obfuscated,My contact email is student [dot] 23 [at] example [dot] net for course feedback.,EMAIL,20,59,obfuscated
+398_spaced,My contact email is student.23 @ example.net for course feedback.,EMAIL,20,44,spaced
+399_obfuscated,Contact me at +1 / 202 / 555 / 0024 regarding the assignment.,PHONE,14,35,obfuscated
+399_spaced,Contact me at + 1   2 0 2   5 5 5   0 0 2 4 regarding the assignment.,PHONE,14,43,spaced
